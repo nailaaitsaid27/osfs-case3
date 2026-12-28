@@ -32,4 +32,4 @@ L’écart entre les deux laboratoires vient en grande partie du choix des seuil
 En appliquant un seuil unique à toutes nos images, on observe bien une diminution du marquage EpCAM, mais elle reste moins marquée que celle rapportée par Westhaven. Le résultat final dépend donc beaucoup de ce paramètre. De plus, comme nous n’avons analysé que trois champs par condition sur des images simulées, ces données ne suffisent pas pour affirmer que le traitement est réellement efficace.
 
 ## Aide de l’IA
-M
+Pour la partie IHC, Claude a guidé les manipulations dans Fiji, écrit le code (dont celui de la figure), proposé les règles de nettoyage , J'ai réalisé moi-même les mesures Fiji.
