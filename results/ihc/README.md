@@ -17,7 +17,7 @@ Fiji, Colour Deconvolution (H DAB), canal Colour_2, seuil 0–150 identique pour
 
 Les valeurs des laboratoires sont recalculées après nettoyage : doublons retirés (20 lignes IHC au départ, 16 après nettoyage), valeur manquante non remplacée, valeur impossible de 140 % écartée.
 
-![Comparaison IHC au seuil 0–150](ihc_comparison_0-150.png)
+![Comparaison IHC au seuil 0–150](ihc_comparison.png)
 
 Test du seuil (IHC_TRT_01) : 75 : 8,53 % ; 150 : 26,62 % ; 200 : 43,06 %.
 
